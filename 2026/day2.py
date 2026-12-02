@@ -16,14 +16,16 @@ class Solution:
 			while cols[idx] != c:
 				idx += 1
 				dist += 1
-				if idx > 5:
+				if idx > 5: #if we loop around, loop 
 					idx = 0
 		return dist
 
 
 	def part2(self,chars):
 		c = Counter(chars) #count occurences of each color
-		s = list(("r"*c["r"]) + ("v"*c["v"]) + ("b"*c["b"]) + ("g"*c["g"]) + ("y"*c["y"]) + ("o"*c["o"])) #rebuild the max length str as a list
+
+		#build a new string "sorted" to the longest possible route
+		s = list(("r"*c["r"]) + ("v"*c["v"]) + ("b"*c["b"]) + ("g"*c["g"]) + ("y"*c["y"]) + ("o"*c["o"])) 
 		return self.part1(s)
 
 
