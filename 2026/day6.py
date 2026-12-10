@@ -12,7 +12,11 @@ class Solution():
 				m.pop(i)
 				for v in vals:
 					m[v].remove(i)
-		return m.popitem().key()
+		return m.popitem()[0]
+
+
+
+
 
 
 with open("input6.txt") as f:
